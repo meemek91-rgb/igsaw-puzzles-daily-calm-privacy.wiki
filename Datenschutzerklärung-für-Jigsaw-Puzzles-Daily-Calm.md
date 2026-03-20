@@ -1,4 +1,4 @@
-igsaw Puzzles Daily Calm ist ein Puzzle-Spiel für iPhone und iPad.
+Jigsaw Puzzles Daily Calm ist ein Puzzle-Spiel für iPhone und iPad.
 
 1. Welche Daten wir erfassen
 Für die Nutzung der App ist kein Account erforderlich.
